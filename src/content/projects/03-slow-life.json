@@ -35,9 +35,9 @@
     {"number": "02", "title": "分镜与拍摄统筹", "summary": "根据校园空间、人物关系和现场条件安排镜头。", "improvement": "为高压段使用更紧的景别与偏冷画面，为松弛段增加双人关系和环境镜头；调整拍摄顺序以适应场地与演员时间，并在开拍前完成机身、供电、监看与附件清点。", "deliverables": ["分镜协调", "场地与演员统筹", "器材清单与机位设计"], "evidence": ["slow-evidence/shooting-kit-01.jpg", "slow-evidence/shooting-kit-02.jpg", "slow-evidence/script-02.png"]},
     {"number": "03", "title": "现场表演与摄影", "summary": "让人物变化通过动作、距离和空间关系被看见。", "improvement": "对表演节奏和眼神停顿进行现场调整；通过固定镜头与运动镜头的比例变化，区分封闭状态与重新参与生活。器材转运留痕进一步说明现场摄影并非概念描述，而是实际完成的执行环节。", "deliverables": ["真人拍摄素材", "表演调度", "现场摄影与器材执行"], "evidence": ["slow-evidence/shooting-kit-02.jpg", "slow-evidence/shooting-kit-01.jpg", "slow-life-poster.webp"]},
     {"number": "04", "title": "剪辑与声音设计", "summary": "以完整正片为主，片花仅作为传播物料。", "improvement": "重新控制段落时长与转场位置，保证倒叙信息可读；在剪映工程中完成对白切分、字幕节点、补帧、变速、音乐与环境声组织，避免将片花误作最终作品。", "deliverables": ["05:05 完整正片", "00:28 片花", "字幕与声音", "剪辑工程留痕"], "evidence": ["slow-evidence/editing-timeline.png", "slow-evidence/script-01.png", "slow-life-poster.webp"]},
-    {"number": "05", "title": "报名材料与交付", "summary": "整理成片、海报、脚本与报名资料。", "improvement": "把创作内容转为可审阅的完整提交包，确保片名、主创、时长和文件版本一致。", "deliverables": ["完整正片", "项目海报", "报名资料与脚本"], "evidence": ["slow-evidence/registration-01.jpg", "slow-evidence/registration-02.jpg", "slow-evidence/registration-03.jpg", "slow-evidence/registration-04.jpg"]}
+    {"number": "05", "title": "报名材料与交付", "summary": "整理成片、海报、脚本与报名资料。", "improvement": "把创作内容转为可审阅的完整提交包，确保片名、主创、时长和文件版本一致。", "deliverables": ["完整正片", "项目海报", "报名资料与脚本"], "evidence": ["slow-evidence/script-01.png", "slow-evidence/script-02.png"]}
   ],
-  "gallery": ["slow-life-poster.webp", "slow-evidence/shooting-kit-01.jpg", "slow-evidence/shooting-kit-02.jpg", "slow-evidence/editing-timeline.png", "slow-evidence/script-01.png", "slow-evidence/script-02.png", "slow-evidence/registration-01.jpg", "slow-evidence/registration-02.jpg", "slow-evidence/registration-03.jpg", "slow-evidence/registration-04.jpg"],
+  "gallery": ["slow-life-poster.webp", "slow-evidence/shooting-kit-01.jpg", "slow-evidence/shooting-kit-02.jpg", "slow-evidence/editing-timeline.png", "slow-evidence/script-01.png", "slow-evidence/script-02.png"],
   "workArchive": {
     "title": "《慢度朝夕》拍摄与剪辑工作留痕",
     "description": "从摄影器材清点、现场转运，到剪映工程中的画面轨、字幕轨、声音素材、补帧与变速节点，完整保留真人短片从拍摄执行到后期交付的证据链。",
