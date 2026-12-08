@@ -1,6 +1,6 @@
 'use strict';
 // The release hash and URL list are inserted by build-offline.py.
-const CACHE = 'panda-pals-offline-4c0ba399a86624f7';
+const CACHE = 'panda-pals-offline-4c0ba399a86624f7a';
 const PREFIX = 'panda-pals-offline-';
 const FILES = ["./", "offline.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 const ROOT = new URL('./', self.location).href;

@@ -1,5 +1,8 @@
 (() => {
   'use strict';
+  const hostSpacing=document.createElement('style');
+  hostSpacing.textContent='.shell{padding-bottom:calc(88px + env(safe-area-inset-bottom))}';
+  document.head.append(hostSpacing);
   const label=document.getElementById('offlineStatus');
   const button=document.getElementById('offlineSave');
   const help=document.getElementById('offlineHelp');
